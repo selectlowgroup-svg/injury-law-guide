@@ -29,6 +29,13 @@ Plain-English personal injury law guides for Washington, Oregon and Arizona, wri
 
 ---
 
+### C. Personal Injury Attorney Location Pages
+8. **[Bellevue Accident Lawyers — Personal injury attorney in Bellevue, Washington](https://selectlowgroup-svg.github.io/injury-law-guide/bellevue-personal-injury-attorney.html)** ([Google Site](https://sites.google.com/view/injury-law-guide-select-law/bellevue-personal-injury-attorney)) · +1 (206) 591-4919
+9. **[Select Law PLLC — Personal injury attorney in Scottsdale, Arizona](https://selectlowgroup-svg.github.io/injury-law-guide/scottsdale-personal-injury-attorney.html)** ([Google Site](https://sites.google.com/view/injury-law-guide-select-law/scottsdale-personal-injury-attorney)) · +1 (602) 910-7525
+10. **[Select Law — Personal injury attorney in Lake Oswego, Oregon](https://selectlowgroup-svg.github.io/injury-law-guide/lake-oswego-personal-injury-attorney.html)** ([Google Site](https://sites.google.com/view/injury-law-guide-select-law/lake-oswego-personal-injury-attorney)) · +1 (503) 495-5090
+
+---
+
 ## 🏛️ Select Law Office Locations
 * **Bellevue Accident Lawyers:** 2223 112th Ave NE, Suite 202, Bellevue, WA 98004 · (206) 591-4919 · [Bellevue Office](https://www.selectlawgroup.com/bellevue-wa/) · [Google Maps](https://share.google/heOqTlFGqQWQ4PI5B)
 * **Select Law – Lake Oswego:** 525 3rd St, Lake Oswego, OR 97034 · (503) 495-5090 · [Lake Oswego Office](https://www.selectlawgroup.com/lake-oswego-or/) · [Google Maps](https://share.google/arjkRlg3UrQQSCKAP)
